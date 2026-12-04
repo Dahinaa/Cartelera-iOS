@@ -1,0 +1,12 @@
+{
+    "images":  [
+                   {
+                       "filename":  "el_viaje_de_chihiro.jpg",
+                       "idiom":  "universal"
+                   }
+               ],
+    "info":  {
+                 "author":  "xcode",
+                 "version":  1
+             }
+}
